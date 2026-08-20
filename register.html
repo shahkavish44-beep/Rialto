@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign the Bond — The Rialto Hack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION (same as index, simplified)
+  ============================================ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">The Rialto Hack</a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">The Tale</a></li>
+        <li><a href="index.html#timeline">The Bond</a></li>
+        <li><a href="index.html#prizes">The Caskets</a></li>
+        <li><a href="index.html#faq">The Trial</a></li>
+      </ul>
+      <a href="index.html" class="nav-cta">Return to Venice</a>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       BOND SIGNING PAGE
+       Framed as an actual contract being drawn up.
+       Form fields = clauses being filled in.
+  ============================================ -->
+  <section id="bond-page">
+    <div class="section-inner bond-page-inner">
+
+      <p class="section-eyebrow">The Final Clause</p>
+      <h1 class="section-title">Sign the Bond</h1>
+      <p class="section-lead">
+        "Content, i' faith. I'll seal to such a bond." Fill in the terms below,
+        and the house of the Rialto Hack shall hold your place.
+      </p>
+
+      <form id="bond-form" class="bond-form" novalidate>
+
+        <div class="bond-field">
+          <label for="fullname">Name of the Merchant</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
+          <span class="field-error" data-error-for="fullname"></span>
+        </div>
+
+        <div class="bond-field">
+          <label for="email">Manner of Correspondence (Email)</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <span class="field-error" data-error-for="email"></span>
+        </div>
+
+        <div class="bond-field">
+          <label for="phone">Signal by Rialto Post (Phone)</label>
+          <input type="tel" id="phone" name="phone" placeholder="10-digit number" required>
+          <span class="field-error" data-error-for="phone"></span>
+        </div>
+
+        <div class="bond-field">
+          <label for="college">House of Learning (College)</label>
+          <input type="text" id="college" name="college" placeholder="Your college / university" required>
+          <span class="field-error" data-error-for="college"></span>
+        </div>
+
+        <div class="bond-field">
+          <label for="year">Years in Service (Year of Study)</label>
+          <select id="year" name="year" required>
+            <option value="" disabled selected>Choose one</option>
+            <option value="1">First Year</option>
+            <option value="2">Second Year</option>
+            <option value="3">Third Year</option>
+            <option value="4">Fourth Year</option>
+            <option value="other">Other</option>
+          </select>
+          <span class="field-error" data-error-for="year"></span>
+        </div>
+
+        <div class="bond-field">
+          <label for="teamname">Name of the Vessel (Team Name)</label>
+          <input type="text" id="teamname" name="teamname" placeholder="Leave blank if sailing solo">
+        </div>
+
+        <div class="bond-field">
+          <label for="teamsize">Souls Aboard (Team Size)</label>
+          <select id="teamsize" name="teamsize" required>
+            <option value="" disabled selected>Choose one</option>
+            <option value="1">Solo</option>
+            <option value="2">2 Merchants</option>
+            <option value="3">3 Merchants</option>
+            <option value="4">4 Merchants</option>
+          </select>
+          <span class="field-error" data-error-for="teamsize"></span>
+        </div>
+
+        <div class="bond-field bond-field-checkbox">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">
+            I hazard all I hath and agree to the terms of the bond
+            (rules &amp; eligibility).
+          </label>
+          <span class="field-error" data-error-for="terms"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-large bond-submit">
+          Seal the Bond →
+        </button>
+
+      </form>
+
+      <!-- Shown after successful "submission" -->
+      <div id="bond-success" class="bond-success" hidden>
+        <p class="bond-success-title">The Bond is Sealed.</p>
+        <p class="bond-success-text">
+          Your place at the Rialto Hack is secured. Watch your correspondence
+          for further word from the house.
+        </p>
+        <a href="index.html" class="btn btn-ghost">Return to Venice</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>The Rialto Hack &mdash; staged in the spirit of Shakespeare, built by builders.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
